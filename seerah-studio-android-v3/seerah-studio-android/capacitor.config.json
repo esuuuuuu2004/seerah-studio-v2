@@ -1,0 +1,8 @@
+{
+ "appId": "com.seerah.studio",
+ "appName": "Seerah Studio",
+ "webDir": "www",
+ "android": {
+  "backgroundColor": "#07131f"
+ }
+}
